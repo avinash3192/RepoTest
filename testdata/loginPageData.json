@@ -1,0 +1,8 @@
+{
+    "expectedLoginHeadText": {
+        "heading": "Log in",
+        "loginInfo": "Sign in with your mobile number, user ID or email to access NammaQA apps."
+    },
+
+    "expectedButtonName": "Log in"
+}
