@@ -1,0 +1,7 @@
+{
+   "login": {"email": "avinashviru.b@gmail.com",
+    "password": "Avi319298!"},
+    "expectedWelcomeMessage": "Welcome to BoWizzy",
+    "expectedPartialMessage": "Welcome",
+    "expectedWizzyTitle": "BoWizzy"
+}
