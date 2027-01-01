@@ -1,4 +1,5 @@
 export class LoginPage {
+        /** @param {import('@playwright/test').Page} page */
     constructor(page) {
         this.page = page;
         this.loginLink = page.getByRole('link', { name: 'Login' });
@@ -16,6 +17,14 @@ export class LoginPage {
     }
 
     async dismissPopup() {
+        try {
+            await this.popupWind.waitFor({ state: 'visible', timeout: 5000 });
+        }
+        // Handle the case where the popup is not present or not visible
+        catch {
+            // If the popup is not present, we can simply return without throwing an error
+            return;
+        }
         await this.popupWind.click();
     }
 
@@ -29,20 +38,5 @@ export class LoginPage {
 
     async getLoginButtonText() {
         return await this.loginButton.innerText();
-    }
-
-    getloginHeader() {
-        return this.loginHeader;
-    }
-
-    getIdTextField() {
-        return this.loginIdTextField;
-    }
-    getPasswordField() {
-        return this.passwordField;
-    }
-    getLoginButton() {
-        return this.loginButton;
-
     }
 }

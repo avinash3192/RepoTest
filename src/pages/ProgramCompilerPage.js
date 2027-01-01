@@ -1,4 +1,5 @@
 export class ProgramCompilerPage {
+        /** @param {import('@playwright/test').Page} page */
      constructor(page) {
         this.page = page;
         this.compilerFrame = page.frameLocator("[title='Online Programming Compiler']");
@@ -8,6 +9,5 @@ export class ProgramCompilerPage {
     progCompRunButton() {
         return this.progCompRun;
     }
-
 }
 

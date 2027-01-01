@@ -1,4 +1,5 @@
 export class AcademyPage{
+        /** @param {import('@playwright/test').Page} page */
     constructor(page){
         this.page = page;
         this.academyHeading = page.getByRole('heading', { name: 'Multiple Career Paths. One' });
